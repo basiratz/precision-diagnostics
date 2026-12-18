@@ -4,3 +4,4 @@ diag.exe
 *.exe
 .vscode
 *.o
+srs.txt
