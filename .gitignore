@@ -1,0 +1,6 @@
+build/
+diag
+diag.exe
+*.exe
+.vscode
+*.o

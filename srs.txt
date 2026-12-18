@@ -1,0 +1,8 @@
+Questions that need a design decision
+Known limitations
+These aren't errors parser can catch, but they matter:
+
+Duplicate timestamps for the same sensor
+Out-of-order timestamps (3000 then 2000)
+Whitespace inside the sensor ID (temp 01)
+Wildly different values (that's what anomaly detection will handle later)

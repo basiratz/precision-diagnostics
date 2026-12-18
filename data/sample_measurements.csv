@@ -1,0 +1,12 @@
+timestamp_ns,sensor_id,value
+1000,temp-01,21.4
+1000,pressure-01,101.2
+2000,temp-01,21.5
+2000,pressure-01,103.2
+ 3000 , temp-01 , 21.7 
+
+2500,pressure-01,102.4
+4000,temp-01,21.4
+3000,pressure-01,103.4
+5000,temp-01,21.8
+6000,temp-01,35.2
